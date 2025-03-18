@@ -1,8 +1,8 @@
 Welcome to the BM25S4021-1 wiki!
 
-# example directions:              
-        Please click on the hyperlink "example directions" in Kingfisher.
+# example code:              
+        example code: 
 
-# FAQ_BM25S4021-1 in Arduino MEGA:             
+# BM25S4021-1 is used in Arduino MEGA 2560:             
         Please click on the hyperlink "FAQ" in Kingfisher
         
